@@ -41,6 +41,7 @@ ledger --provider ollama --model qwen2.5:7b   # fully local
 - [Supported models](#supported-models)
 - [Project layout](#project-layout)
 - [Development](#development)
+- [Known limits](#known-limits)
 - [Design notes](#design-notes)
 
 ## What Ledger does
@@ -846,6 +847,20 @@ go -C checker test ./... # checker rules
 
 CI runs all of the above on Linux and macOS. Tagging `v*` publishes to npm
 with prebuilt checker binaries for five platforms.
+
+## Known limits
+
+- **The checker misses most false claims on real traces.** On 13,664 real
+  OpenHands turns its precision is 21% and its recall is 31%: about four of
+  five flags are wrong, and it catches about a third of the false claims. It
+  does much better on the controlled scenarios above, which are closer to what
+  the rules were written for.
+- **The labels for the real traces come from a model, not from people.** Two
+  blind passes agreed on 292 of 300 shared turns (kappa 0.75), but both came
+  from the same model family.
+- **Fleet throughput stops growing past about 32 clients.** Each stored turn is
+  one Postgres transaction, and that is the bottleneck, not the queue.
+- **Not on npm yet.** Install from source as shown in Getting started.
 
 ## Design notes
 
