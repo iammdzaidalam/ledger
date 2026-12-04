@@ -54,7 +54,7 @@
 		"clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
 	},
 	"dependencies": {
-		"@anthropic-ai/sdk": "^0.32.0",
+		"@anthropic-ai/sdk": "^1.16.0",
 		"@google/genai": "^1.52.0",
 		"consola": "^3.4.2",
 		"diff": "^8.0.4",
