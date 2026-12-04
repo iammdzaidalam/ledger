@@ -18,7 +18,7 @@
 	},
 	"devDependencies": {
 		"@types/node": "^22.20.5",
-		"@types/react": "^19.1.0",
+		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.1.0",
 		"@vitejs/plugin-react": "^5.0.0",
 		"sharp": "^0.34.5",
