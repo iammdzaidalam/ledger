@@ -65,7 +65,7 @@
 		"react": "^19.3.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.3.5",
+		"@biomejs/biome": "^2.6.9",
 		"@types/diff": "^7.0.1",
 		"@types/node": "^22.15.29",
 		"@types/react": "^19.3.0",
